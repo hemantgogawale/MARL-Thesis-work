@@ -1,0 +1,14 @@
+bus_id,name,agent_type
+0,Substation,grid_connection
+1,Solar_A,solar_pv
+2,Solar_B,solar_pv
+3,Solar_C,solar_pv
+4,Wind_A,wind
+5,Wind_B,wind
+6,Battery_A,storage
+7,Battery_B,storage
+8,Battery_C,storage
+9,DR_Residential,demand_response
+10,DR_Commercial,demand_response
+11,Load_Fixed_A,fixed_load
+12,Load_Fixed_B,fixed_load

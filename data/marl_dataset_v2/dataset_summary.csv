@@ -1,0 +1,16 @@
+,value
+dataset_source,"IEEE DataPort – Integrated Microgrid Dataset (Kimani & Ngari, 2026)"
+timesteps,2784
+agents,12
+obs_features_per_agent,13
+episode_length_steps,96
+total_episodes,673
+train_episodes,471
+val_episodes,101
+test_episodes,101
+fault_episode_fraction,1.0
+pf_convergence_rate,100.0
+voltage_min_pu,0.9993
+voltage_max_pu,1.0005
+reward_mean,0.0
+reward_std,1.0
